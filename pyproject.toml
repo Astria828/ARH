@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arh"
+version = "0.1.0"
+description = "ARH local AI coding agent"
+requires-python = ">=3.14"
+dependencies = [
+  "deepagents>=0.6.11,<0.7",
+  "fastapi>=0.138.0",
+  "uvicorn>=0.49.0",
+  "langchain-openai>=1.3.2",
+  "openai>=2",
+  "langgraph-checkpoint-sqlite>=3.1.0",
+  "python-dotenv>=1.2.2",
+  "requests>=2.32.0",
+  "socksio>=1.0",
+  "zhipuai>=2.1.5",
+]
+
+[tool.setuptools.packages.find]
+include = ["agent*"]
+exclude = ["ui*", "data*", "logs*", "docs*", "scripts*", "teachding_docs*"]
+
+[tool.setuptools.package-data]
+"agent.store" = ["schema.sql"]
+"agent" = ["memory/*.md", "reviewer_rules/*.md", "skills/*/SKILL.md"]

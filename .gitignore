@@ -1,0 +1,18 @@
+.env
+.venv/
+.venv.broken-bak/
+logs/
+data/
+__pycache__/
+*.pyc
+arh.egg-info/
+.idea/
+.tmp_fetch_url_workspace/
+.claude/settings.local.json
+ui/node_modules/
+ui/dist/
+ui/.tanstack/tmp/
+ui/tsconfig.tsbuildinfo
+ui/.output/
+/teachding_docs_LX_AICODING/
+/基于Harness架构的AI Coding项目说明/
